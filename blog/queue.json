@@ -1,13 +1,8 @@
 {
   "site": "https://iogacigun.ru",
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "awaiting": [],
   "scheduled": [
-    {
-      "slug": "yoga-pri-boli-v-poyasnice-uprazhneniya",
-      "title": "Йога при боли в пояснице: упражнения для начинающих и правила безопасности",
-      "date": "2026-12-07"
-    },
     {
       "slug": "yoga-pri-boli-v-spine-onlajn",
       "title": "Йога при боли в спине: с чего начать и можно ли заниматься онлайн",
@@ -15,6 +10,12 @@
     }
   ],
   "published": [
+    {
+      "slug": "yoga-pri-boli-v-poyasnice-uprazhneniya",
+      "title": "Йога при боли в пояснице: упражнения для начинающих и правила безопасности",
+      "url": "https://iogacigun.ru/blog/yoga-pri-boli-v-poyasnice-uprazhneniya/",
+      "date": "2026-12-07"
+    },
     {
       "slug": "yoga-posle-35-s-chego-nachat",
       "title": "Йога после 35: с чего начать женщине, которая давно не занималась спортом",
