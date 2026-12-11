@@ -26,6 +26,7 @@
     "/yoga-dlya-spiny-onlayn.html",
     "/yoga-pri-boli-v-poyasnice.html",
     "/individualnye-zanyatiya-yogoy-onlayn.html",
+    "/cigun-onlayn.html",
     "/privacy.html",
     "/consent.html"
   ],
@@ -33,7 +34,9 @@
   "previewSecret": "847ee89b45cb4b10",
   "theme": {
     "ink": "var(--ink)",
-    "soft": "var(--navy-soft)",
+    "soft": "var(--ink-soft)",
+    "accent": "var(--gold-dark)",
+    "accent-soft": "var(--gold-soft)",
     "line": "var(--line)"
   }
 }

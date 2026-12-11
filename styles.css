@@ -284,3 +284,21 @@ ul{list-style:none}
 .cookie a{color:var(--gold-dark);font-weight:600;text-decoration:underline}
 .cookie__actions{display:flex;gap:10px;flex-wrap:wrap}
 .cookie .btn{padding:10px 18px;font-size:14px}
+
+/* первый экран и cookie на телефоне */
+.hero__tg{flex-basis:100%;font-size:14.5px;color:var(--ink-soft)}
+.hero__tg a,.form__hint a{color:var(--gold-dark);font-weight:700;text-decoration:underline}
+@media (max-width:560px){
+  .hero{padding:22px 0 56px}
+  .hero .eyebrow{font-size:11.5px;margin-bottom:10px}
+  .hero h1{font-size:25px;margin-bottom:14px}
+  .hero__grid .hero__text{display:flex;flex-direction:column}
+  .hero__grid .hero__cta{order:1;gap:10px;margin-bottom:20px}
+  .hero__grid .hero__cta .btn{width:100%}
+  .hero__grid .hero__cta .btn--outline{display:none}
+  .hero__grid .hero__lead{order:2;font-size:16px;margin-bottom:24px}
+  .hero__grid .hero__stats{order:3}
+  .cookie{left:8px;right:8px;bottom:8px;padding:10px 12px;gap:8px}
+  .cookie p{font-size:12px;line-height:1.4}
+  .cookie .btn{padding:7px 12px;font-size:13px}
+}
