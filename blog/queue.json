@@ -1,13 +1,8 @@
 {
   "site": "https://iogacigun.ru",
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "awaiting": [],
   "scheduled": [
-    {
-      "slug": "dyhanie-v-yoge-kak-dyshat-glubzhe",
-      "title": "Дыхание в йоге: как научиться дышать глубже и спокойнее",
-      "date": "2026-12-21"
-    },
     {
       "slug": "kak-podgotovitsya-k-zanyatiyu-yogoy-po-zoom",
       "title": "Как подготовиться к занятию йогой по Zoom дома",
@@ -20,6 +15,12 @@
     }
   ],
   "published": [
+    {
+      "slug": "dyhanie-v-yoge-kak-dyshat-glubzhe",
+      "title": "Дыхание в йоге: как научиться дышать глубже и спокойнее",
+      "url": "https://iogacigun.ru/blog/dyhanie-v-yoge-kak-dyshat-glubzhe/",
+      "date": "2026-12-21"
+    },
     {
       "slug": "yoga-pri-boli-v-spine-onlajn",
       "title": "Йога при боли в спине: с чего начать и можно ли заниматься онлайн",
