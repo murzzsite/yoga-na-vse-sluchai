@@ -1,13 +1,8 @@
 {
   "site": "https://iogacigun.ru",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "awaiting": [],
   "scheduled": [
-    {
-      "slug": "kak-podgotovitsya-k-zanyatiyu-yogoy-po-zoom",
-      "title": "Как подготовиться к занятию йогой по Zoom дома",
-      "date": "2026-12-28"
-    },
     {
       "slug": "korotkie-kompleksy-yogi-doma-kogda-net-vremeni",
       "title": "Йога на 10-20 минут дома: как выбрать короткий комплекс под свой день",
@@ -15,6 +10,12 @@
     }
   ],
   "published": [
+    {
+      "slug": "kak-podgotovitsya-k-zanyatiyu-yogoy-po-zoom",
+      "title": "Как подготовиться к занятию йогой по Zoom дома",
+      "url": "https://iogacigun.ru/blog/kak-podgotovitsya-k-zanyatiyu-yogoy-po-zoom/",
+      "date": "2026-12-28"
+    },
     {
       "slug": "dyhanie-v-yoge-kak-dyshat-glubzhe",
       "title": "Дыхание в йоге: как научиться дышать глубже и спокойнее",
